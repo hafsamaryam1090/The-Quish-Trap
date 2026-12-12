@@ -1,0 +1,1212 @@
+
+/* =========================================
+   THE QUISH TRAP
+   DIGITAL VANGUARDS CYBERSECURITY WEBSITE
+========================================= */
+
+
+/* ========== 1. COLOR VARIABLES ========== */
+
+:root {
+
+    --background: #07111f;
+    --surface: #101e30;
+    --surface-light: #172b40;
+
+    --red: #ff4057;
+    --cyan: #42d9e8;
+
+    --white: #f5f7fa;
+    --gray: #aab8c8;
+
+}
+
+
+/* ========== 2. GENERAL SETTINGS ========== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    background: var(--background);
+
+    color: var(--white);
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    line-height: 1.7;
+
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* ========== 3. HOMEPAGE ========== */
+
+.hero {
+
+    min-height: 720px;
+
+    background:
+
+        linear-gradient(
+            rgba(4, 12, 24, 0.84),
+            rgba(4, 12, 24, 0.94)
+        ),
+
+        url("images/banner.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    border-bottom: 2px solid var(--red);
+
+}
+
+
+/* ========== 4. NAVIGATION BAR ========== */
+
+.navbar {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 25px 0;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+}
+
+.logo {
+
+    font-size: 23px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+
+}
+
+.logo span {
+    color: var(--red);
+}
+
+.nav-links {
+
+    display: flex;
+
+    list-style: none;
+
+    gap: 22px;
+
+    flex-wrap: wrap;
+
+}
+
+.nav-links a {
+
+    color: var(--gray);
+
+    font-size: 14px;
+
+    transition: 0.3s;
+
+}
+
+.nav-links a:hover {
+    color: var(--cyan);
+}
+
+
+/* ========== 5. HERO CONTENT ========== */
+
+.hero-content {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding-top: 130px;
+
+}
+
+.tagline,
+.small-title {
+
+    color: var(--cyan);
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+
+}
+
+.hero h1 {
+
+    font-size: clamp(45px, 7vw, 85px);
+
+    line-height: 1.1;
+
+    max-width: 850px;
+
+    margin-bottom: 25px;
+
+}
+
+.hero h1 span {
+
+    color: var(--red);
+
+    display: block;
+
+}
+
+.hero-description {
+
+    color: var(--gray);
+
+    font-size: 18px;
+
+    max-width: 600px;
+
+    margin-bottom: 35px;
+
+}
+
+.btn {
+
+    display: inline-block;
+
+    background: var(--red);
+
+    color: white;
+
+    padding: 13px 25px;
+
+    border-radius: 4px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+
+}
+
+.btn:hover {
+
+    background: #d72e46;
+
+    transform: translateY(-3px);
+
+}
+
+.hero-note {
+
+    margin-top: 40px;
+
+    color: var(--gray);
+
+    font-size: 11px;
+
+    letter-spacing: 3px;
+
+}
+
+
+/* ========== 6. GENERAL SECTIONS ========== */
+
+.section {
+
+    width: 90%;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 100px 0;
+
+}
+
+.section-heading {
+
+    text-align: center;
+
+    max-width: 800px;
+
+    margin: 0 auto 50px;
+
+}
+
+.section-heading h2 {
+
+    font-size: clamp(30px, 5vw, 48px);
+
+    margin-bottom: 15px;
+
+    line-height: 1.2;
+
+}
+
+.section-heading h2 span {
+    color: var(--red);
+}
+
+.section-heading p:not(.small-title) {
+
+    color: var(--gray);
+
+}
+
+
+/* ========== 7. INFORMATION CARDS ========== */
+
+.cards {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+}
+
+.card {
+
+    background: var(--surface);
+
+    padding: 30px;
+
+    border: 1px solid #263b50;
+
+    border-radius: 9px;
+
+    transition: 0.3s;
+
+}
+
+.card:hover {
+
+    transform: translateY(-7px);
+
+    border-color: var(--cyan);
+
+}
+
+.card-number {
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+    color: var(--red);
+
+    margin-bottom: 15px;
+
+}
+
+.card h3 {
+
+    color: var(--cyan);
+
+    font-size: 20px;
+
+    margin-bottom: 12px;
+
+}
+
+.card p {
+
+    color: var(--gray);
+
+    font-size: 15px;
+
+}
+
+
+/* ========== 8. IMPORTANCE SECTION ========== */
+
+.importance {
+
+    background: #0d1c2c;
+
+    padding: 100px 5%;
+
+    display: grid;
+
+    grid-template-columns: 1.5fr 1fr;
+
+    gap: 60px;
+
+    align-items: center;
+
+}
+
+.importance-content,
+.importance-box {
+
+    max-width: 650px;
+
+}
+
+.importance-content h2 {
+
+    font-size: 45px;
+
+    line-height: 1.2;
+
+    margin-bottom: 25px;
+
+}
+
+.importance-content h2 span {
+
+    color: var(--red);
+
+    display: block;
+
+}
+
+.importance-content p {
+
+    color: var(--gray);
+
+    margin-bottom: 15px;
+
+}
+
+.importance-box {
+
+    background: var(--surface-light);
+
+    border-left: 4px solid var(--red);
+
+    padding: 35px;
+
+    border-radius: 7px;
+
+}
+
+.importance-box h3 {
+
+    color: var(--cyan);
+
+    margin-bottom: 10px;
+
+}
+
+.importance-box p {
+
+    color: var(--gray);
+
+    margin-bottom: 25px;
+
+}
+
+
+/* ========== 9. REAL-LIFE SCENARIO ========== */
+
+.story-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 22px;
+
+}
+
+.story-card {
+
+    background: var(--surface);
+
+    padding: 30px;
+
+    border-top: 3px solid var(--cyan);
+
+    border-radius: 6px;
+
+}
+
+.story-card span {
+
+    color: var(--red);
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+}
+
+.story-card h3 {
+
+    margin: 15px 0;
+
+}
+
+.story-card p {
+
+    color: var(--gray);
+
+}
+
+.lesson {
+
+    margin-top: 30px;
+
+    padding: 30px;
+
+    background: #251927;
+
+    border-left: 4px solid var(--red);
+
+}
+
+.lesson h3 {
+
+    color: var(--red);
+
+    margin-bottom: 10px;
+
+}
+
+.lesson p {
+    color: var(--gray);
+}
+
+
+/* ========== 10. WARNING SECTION ========== */
+
+.warning-section {
+
+    background: #0d1c2c;
+
+    padding: 100px 5%;
+
+}
+
+.warning-list {
+
+    max-width: 850px;
+
+    margin: auto;
+
+}
+
+.warning-item {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 22px;
+
+    margin-bottom: 15px;
+
+    background: var(--surface);
+
+    border: 1px solid #263b50;
+
+    border-radius: 7px;
+
+}
+
+.warning-item span {
+
+    display: grid;
+
+    place-items: center;
+
+    min-width: 42px;
+
+    height: 42px;
+
+    background: var(--red);
+
+    border-radius: 50%;
+
+    font-size: 23px;
+
+    font-weight: bold;
+
+}
+
+.warning-item h3 {
+    color: var(--cyan);
+}
+
+.warning-item p {
+    color: var(--gray);
+}
+
+
+/* ========== 11. PROTECTION CARDS ========== */
+
+.protection-cards {
+
+    grid-template-columns: repeat(3, 1fr);
+
+}
+
+
+/* ========== 12. EMERGENCY RESPONSE ========== */
+
+.response-section {
+
+    padding: 100px 5%;
+
+    background: #0b1928;
+
+}
+
+.response-content {
+
+    max-width: 900px;
+
+    margin: auto;
+
+}
+
+.response-step {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 22px;
+
+    margin-bottom: 15px;
+
+    background: var(--surface);
+
+    border-radius: 6px;
+
+}
+
+.response-step strong {
+
+    color: var(--red);
+
+    font-size: 25px;
+
+    min-width: 40px;
+
+}
+
+.response-step p {
+    color: var(--gray);
+}
+
+
+/* ========== 13. POSTER SECTION ========== */
+
+.poster-section {
+    text-align: center;
+}
+
+.poster-container {
+
+    max-width: 650px;
+
+    margin: auto;
+
+    padding: 12px;
+
+    background: var(--surface);
+
+    border: 1px solid #263b50;
+
+    border-radius: 9px;
+
+}
+
+.poster-container img {
+
+    width: 100%;
+
+    height: auto;
+
+    display: block;
+
+    border-radius: 5px;
+
+}
+
+.poster-caption {
+
+    color: var(--cyan);
+
+    font-size: 11px;
+
+    letter-spacing: 2px;
+
+    margin-top: 20px;
+
+}
+
+
+/* ========== 14. FINAL BANNER ========== */
+
+.final-banner {
+
+    text-align: center;
+
+    padding: 85px 5%;
+
+    background: linear-gradient(
+        120deg,
+        #321827,
+        #10283b
+    );
+
+    border-top: 1px solid var(--red);
+
+    border-bottom: 1px solid var(--red);
+
+}
+
+.final-banner h2 {
+
+    font-size: clamp(30px, 5vw, 55px);
+
+    margin-bottom: 15px;
+
+}
+
+.final-banner p:not(.small-title) {
+
+    color: var(--gray);
+
+    margin-bottom: 25px;
+
+}
+
+
+/* ========== 15. FOOTER ========== */
+
+.footer {
+
+    text-align: center;
+
+    padding: 45px 5%;
+
+    color: var(--gray);
+
+}
+
+.footer h2 {
+
+    color: var(--cyan);
+
+    letter-spacing: 3px;
+
+}
+
+.footer-subtitle {
+
+    color: var(--red);
+
+    font-weight: bold;
+
+    font-size: 13px;
+
+    margin: 8px 0 20px;
+
+}
+
+.footer-line {
+
+    height: 1px;
+
+    background: #263b50;
+
+    max-width: 600px;
+
+    margin: 25px auto;
+
+}
+
+.copyright,
+.credits {
+
+    font-size: 12px;
+
+    margin-top: 10px;
+
+}
+
+.back-link {
+
+    display: inline-block;
+
+    color: var(--cyan);
+
+    margin-top: 20px;
+
+    font-weight: bold;
+
+}
+
+
+/* ========== 16. TABLET RESPONSIVENESS ========== */
+
+@media (max-width: 900px) {
+
+    .navbar {
+
+        flex-direction: column;
+
+        align-items: center;
+
+    }
+
+    .nav-links {
+
+        justify-content: center;
+
+    }
+
+    .cards,
+    .story-grid,
+    .protection-cards {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .importance {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+/* ========== 17. MOBILE RESPONSIVENESS ========== */
+
+@media (max-width: 600px) {
+
+    .hero {
+        min-height: 650px;
+    }
+
+    .hero-content {
+        padding-top: 90px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .cards,
+    .story-grid,
+    .protection-cards {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .importance-content h2 {
+        font-size: 32px;
+    }
+
+    .warning-item {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .response-step {
+        align-items: flex-start;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+}
+
+/* OUR TEAM SECTION */
+
+.team-section {
+    padding: 90px 5%;
+    background: #0d1c2c;
+}
+
+.team-grid {
+    max-width: 1000px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.team-card {
+    background: #101e30;
+    border: 1px solid #263b50;
+    border-bottom: 3px solid #ff4057;
+
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.team-card:hover {
+    transform: translateY(-7px);
+    border-color: #42d9e8;
+}
+
+.team-number {
+    color: #ff4057;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.team-card h3 {
+    color: #42d9e8;
+    font-size: 18px;
+}
+
+.team-card p {
+    color: #aab8c8;
+    margin-top: 10px;
+}
+.team-card h3 {
+    color :#aab8c8;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.team-card p {
+    color :#42d9e8;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   STICKY CYBERSECURITY NEWS SIDEBAR
+========================================= */
+
+.news-sidebar {
+    position: fixed;
+    top: 110px;
+    right: 20px;
+    width: 270px;
+    max-height: calc(100vh - 130px);
+    overflow-y: auto;
+
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px;
+
+    z-index: 1000;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Sidebar Heading */
+
+.news-heading {
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.news-heading h2 {
+    display: inline-block;
+    color: var(--cyan);
+    font-size: 19px;
+    margin: 0 0 8px;
+}
+
+.news-heading p {
+    color: var(--muted);
+    font-size: 12px;
+    margin: 5px 0 0;
+}
+
+/* Live Indicator */
+
+.live-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    background: var(--red);
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+/* Individual News Items */
+
+.news-item {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.news-category {
+    color: var(--red);
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.news-item h3 {
+    color: var(--text);
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+.news-item p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.news-item a {
+    display: inline-block;
+    color: var(--cyan);
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 5px;
+}
+
+.news-item a:hover {
+    color: var(--red);
+}
+
+/* Sidebar Footer */
+
+.news-footer {
+    text-align: center;
+    padding-top: 15px;
+}
+
+.news-footer p {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.news-footer strong {
+    color: var(--cyan);
+    font-size: 13px;
+}
+
+/* Reserve Space for Sidebar */
+
+main {
+    margin-right: 310px;
+}
+
+footer {
+    margin-right: 310px;
+}
+
+
+/* =========================================
+   SEPARATE CYBERSECURITY NEWS SIDEBAR
+========================================= */
+
+.news-sidebar {
+    position: fixed;
+    top: 115px;
+    right: 25px;
+
+    width: 280px;
+    max-height: calc(100vh - 140px);
+    overflow-y: auto;
+
+    /* Separate appearance */
+    background: #11243a;
+    border: 1px solid #294158;
+    border-top: 3px solid #42d9e8;
+    border-radius: 16px;
+
+    padding: 22px;
+
+    /* Shadow creates separation */
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.55);
+
+    z-index: 1000;
+}
+
+/* Sidebar Heading */
+
+.news-heading {
+    background: #0b1929;
+    padding: 15px;
+    margin: -22px -22px 15px;
+    border-radius: 13px 13px 0 0;
+    border-bottom: 1px solid #294158;
+}
+
+.news-heading h2 {
+    display: inline-block;
+    color: #42d9e8;
+    font-size: 19px;
+    margin: 0 0 8px;
+}
+
+.news-heading p {
+    color: #b3c0cf;
+    font-size: 12px;
+    margin: 5px 0 0;
+}
+
+/* Live Indicator */
+
+.live-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    background: #ff4057;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+/* News Items */
+
+.news-item {
+    background: #0d1c2c;
+    border: 1px solid #294158;
+    border-radius: 10px;
+    padding: 13px;
+    margin-bottom: 13px;
+    transition: 0.3s;
+}
+
+.news-item:hover {
+    border-color: #42d9e8;
+    transform: translateY(-2px);
+}
+
+.news-category {
+    color: #ff4057;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.news-item h3 {
+    color: #f4f7fb;
+    font-size: 15px;
+    margin: 9px 0;
+}
+
+.news-item p {
+    color: #b3c0cf;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.news-item a {
+    display: inline-block;
+    color: #42d9e8;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    margin-top: 5px;
+}
+
+.news-item a:hover {
+    color: #ff4057;
+}
+
+/* Sidebar Footer */
+
+.news-footer {
+    text-align: center;
+    padding-top: 10px;
+}
+
+.news-footer p {
+    color: #b3c0cf;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.news-footer strong {
+    color: #42d9e8;
+    font-size: 13px;
+}
+
+/* Space for Sidebar */
+
+main,
+footer {
+    margin-right: 335px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 1000px) {
+
+    .news-sidebar {
+        position: static;
+        width: auto;
+        max-height: none;
+        margin: 25px 20px;
+    }
+
+    main,
+    footer {
+        margin-right: 0;
+    }
+
+}
